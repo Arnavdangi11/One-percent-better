@@ -1,0 +1,19 @@
+{
+    "logs": {
+        "2026-11-27": {
+            "sleep": 11.0,
+            "water": 1.0,
+            "exercise": 22.0,
+            "study": 12.0,
+            "mood": 5.0,
+            "score": 77.2
+        }
+    },
+    "habits": {},
+    "tasks": [
+        {
+            "title": "5",
+            "done": false
+        }
+    ]
+}
